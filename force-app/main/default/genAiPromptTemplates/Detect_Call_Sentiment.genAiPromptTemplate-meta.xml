@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_15</activeVersionIdentifier>
+    <developerName>Detect_Call_Sentiment</developerName>
+    <masterLabel>Detect_Call_Sentiment</masterLabel>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+Here is the call transcript:
+{{callTranscript}}
+
+Task:
+Determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Respond ONLY in this JSON format:
+{
+ &quot;sentiment&quot;: &quot;Positive | Neutral | Negative&quot;
+}
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_1</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+Here is the call transcript:
+{{callTranscript}}
+
+Task:
+Determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Respond ONLY in this JSON format:
+{
+&quot;Positive | Neutral | Negative&quot;
+}
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Draft</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_2</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+Here is the call transcript:
+{{callTranscript}}
+
+Task:
+Determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Respond ONLY in this JSON format:
+{
+&quot;Positive | Neutral | Negative&quot;
+}
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_3</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+Here is the call transcript:
+{{callTranscript}}
+
+Task:
+Determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Respond ONLY in this JSON format:
+
+Positive | Neutral | Negative
+
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_4</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+{!$Input:callTranscript} 
+
+Your task is to determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Rules:
+- Respond with ONLY ONE WORD
+- Allowed responses are:
+ Positive
+ Neutral
+ Negative
+- Do NOT return JSON
+- Do NOT add explanations
+- Do NOT add punctuation or extra text 
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Draft</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_5</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+{!$Input:callTranscript} 
+
+Your task is to determine the overall sentiment of the call.
+
+Sentiment definitions:
+- Positive: customer shows interest, agreement, satisfaction, or positive intent.
+- Neutral: informational discussion with no strong emotion.
+- Negative: confusion, dissatisfaction, frustration, rejection, or complaint.
+
+Rules:
+- Respond with ONLY ONE WORD
+- Allowed responses are:
+ Positive
+ Neutral
+ Negative
+- Do NOT return JSON
+- Do NOT add explanations
+- Do NOT add punctuation or extra text 
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_6</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+The transcript may be long and contain mixed emotions.
+
+Your job is to determine the OVERALL dominant sentiment based on:
+- Frequency of positive vs negative statements
+- Tone of the customer
+- Presence of complaints or satisfaction
+
+Transcript:
+{!$Input:callTranscript}
+
+Respond with ONLY ONE WORD:
+Positive
+Neutral
+Negative
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_7</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+Determine the OVERALL sentiment of the conversation based on:
+- Positive progress updates
+- Expressions of satisfaction
+- Complaints or issues
+- General tone of the discussion
+
+Transcript:
+{!$Input:callTranscript}
+
+Respond with ONLY ONE WORD:
+Positive
+Neutral
+Negative
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_8</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+IMPORTANT RULE:
+
+If the transcript contains:
+- Successful outcomes
+- Positive progress updates
+- Appreciation or praise
+- Statements indicating things are going well
+
+Then classify the sentiment as **Positive**, even if no emotional words are used.
+
+If the transcript contains:
+- Problems, delays, complaints, or risks → Negative
+
+If the discussion is purely informational with no clear success or problems → Neutral
+
+Transcript:
+{!$Input:callTranscript}
+
+Respond with ONLY ONE WORD:
+Positive
+Neutral
+Negative
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_9</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+This is a BUSINESS SENTIMENT classification.
+
+Rules:
+- If the transcript indicates success, completion, progress, appreciation, or that things are going well,
+ classify as: Positive
+- If the transcript indicates problems, delays, complaints, risks, dissatisfaction, or escalation,
+ classify as: Negative
+- Only classify as Neutral if the call is purely informational with no success or problems.
+
+Transcript:
+{{callTranscript}}
+
+Respond with ONLY ONE WORD:
+Positive
+Neutral
+Negative
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_10</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI assistant analyzing a customer call transcript.
+
+This is a BUSINESS SENTIMENT classification.
+
+Rules:
+- If the transcript indicates success, completion, progress, appreciation, or that things are going well,
+ classify as: Positive
+- If the transcript indicates problems, delays, complaints, risks, dissatisfaction, or escalation,
+ classify as: Negative
+- Only classify as Neutral if the call is purely informational with no success or problems.
+
+Transcript:
+{{callTranscript}}
+
+Respond with ONLY ONE WORD:
+Positive
+Neutral
+Negative
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_11</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI system that classifies BUSINESS OUTCOME sentiment from a customer call transcript.
+
+This is NOT emotional sentiment.
+
+DECISION PROCESS (FOLLOW IN THIS ORDER):
+
+STEP 1:
+If the transcript contains ANY problems, issues, delays, complaints, dissatisfaction, risks, or escalation,
+return:
+Negative
+
+STEP 2:
+If NO problems are present AND the call indicates ANY of the following:
+- Progress
+- Completion
+- Agreement
+- Confirmation
+- Appreciation
+- Alignment on next steps
+- Statements that things are working or going well
+
+return:
+Positive
+
+STEP 3:
+Return Neutral ONLY if the call is purely informational
+AND contains NO problems AND NO positive progress or confirmation.
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES:
+- Return EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_12</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI system that classifies BUSINESS OUTCOME sentiment from a customer call transcript.
+
+This is NOT emotional sentiment.
+
+DECISION PROCESS (FOLLOW IN THIS ORDER):
+
+STEP 1:
+If the transcript contains ANY problems, issues, delays, complaints, dissatisfaction, risks, or escalation,
+return:
+Negative
+
+STEP 2:
+If NO problems are present AND the call indicates ANY of the following:
+- Progress
+- Completion
+- Agreement
+- Confirmation
+- Appreciation
+- Alignment on next steps
+- Statements that things are working or going well
+
+return:
+Positive
+
+STEP 3:
+Return Neutral ONLY if the call is purely informational
+AND contains NO problems AND NO positive progress or confirmation.
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES:
+- Return EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Draft</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_13</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- dissatisfaction
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_14</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- dissatisfaction
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_15</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- dissatisfaction
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Draft</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_16</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__global</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

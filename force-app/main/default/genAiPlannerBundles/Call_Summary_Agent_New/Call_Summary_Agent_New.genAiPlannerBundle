@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <description>Summarizes the latest call transcript</description>
+    <localActionLinks>
+        <genAiFunctionName>AnswerQuestionsWithKnowledge_16jfj000001J7GX</genAiFunctionName>
+    </localActionLinks>
+    <localTopicLinks>
+        <genAiPluginName>Call_Sentiment_Analysis_16jfj000001J7GX</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Escalated_Calls_Count_16jfj000001J7GX</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>GeneralFAQ_16jfj000001J7GX</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>Summarize_Latest_Call_16jfj000001J7GX</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>Escalated_Calls_Count_16jfj000001J7GX</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Answers questions about how many customer calls are escalated.</description>
+        <developerName>Escalated_Calls_Count_16jfj000001J7GX</developerName>
+        <genAiPluginInstructions>
+            <description>If a user requests information on an escalated call, provide details available in the system.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If the required information is not available, ask the user for additional details to assist further.</description>
+            <developerName>instruction_2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 2</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Offer to escalate the issue to a human agent if the user&apos;s concern cannot be resolved within the topic scope.</description>
+            <developerName>instruction_3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 3</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Ensure all relevant details about the escalated call are documented and confirmed with the user.</description>
+            <developerName>instruction_4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 4</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>How many calls are escalated
+How many escalated calls
+Escalated call count
+Number of escalated calls
+Customer escalations count
+How many customer complaints
+Calls escalated by customers</description>
+            <developerName>instruction_5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 5</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Get_Escalated_Call_Count_179fj000001f7Y1</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Get_Escalated_Call_Count_179fj000001f7Y1</fullName>
+            <description>Use this action to return the total number of customer escalated calls.
+An escalated call is identified when Customer_Escalation__c is true.
+Ignore the input parameter.
+Do not ask the user any follow-up questions.
+Always return the escalated call count.</description>
+            <developerName>Get_Escalated_Call_Count_179fj000001f7Y1</developerName>
+            <invocationTarget>EscalatedCallService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Escalated_Call_Count</localDeveloperName>
+            <masterLabel>Get Escalated Call Count</masterLabel>
+            <progressIndicatorMessage>Fetching escalated call count...</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>Escalated_Calls_Count</localDeveloperName>
+        <masterLabel>Escalated Calls Count</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Use this topic to answer questions about escalated customer calls.
+This includes how many calls were escalated or customer complaints.
+Always use the escalated call count action.
+Do not ask the user for clarification.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>Call_Sentiment_Analysis_16jfj000001J7GX</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Classifies and evaluates calls based on their sentiment as positive, neutral, or negative.</description>
+        <developerName>Call_Sentiment_Analysis_16jfj000001J7GX</developerName>
+        <genAiPluginInstructions>
+            <description>Analyze the sentiment of the call based on the provided data or transcript.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Classify the sentiment as positive, neutral, or negative.</description>
+            <developerName>instruction_2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 2</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If sentiment is unclear, ask for more context or clarification.</description>
+            <developerName>instruction_3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 3</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Provide a summary of the sentiment classification for the call.</description>
+            <developerName>instruction_4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 4</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>How many calls are positive
+How many calls are negative
+How many calls are neutral
+Number of positive calls
+Positive call count
+Negative call count
+Neutral call count
+Calls with positive sentiment
+Calls with negative sentiment
+Calls with neutral sentiment</description>
+            <developerName>instruction_5</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 5</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Get_Call_Sentiment_Summary_179fj000001f76b</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Get_Call_Sentiment_Summary_179fj000001f76b</fullName>
+            <description>Use this action when the user asks about call sentiment analytics, including: - how many calls are positive, negative, or neutral - summaries of call sentiment - subjects of positive or negative calls - overall call health or quality trends</description>
+            <developerName>Get_Call_Sentiment_Summary_179fj000001f76b</developerName>
+            <invocationTarget>CallSentimentSummaryService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Call_Sentiment_Summary</localDeveloperName>
+            <masterLabel>Get Call Sentiment Summary</masterLabel>
+            <progressIndicatorMessage>analyzing call Sentiment</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>Call_Sentiment_Analysis</localDeveloperName>
+        <masterLabel>Call Sentiment Analysis</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Use this topic to answer questions about call sentiment counts.
+This includes how many calls are positive, neutral, or negative.
+Always use the sentiment summary action to answer these questions.
+Do not ask the user for clarification.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>Summarize_Latest_Call_16jfj000001J7GX</fullName>
+        <aiPluginUtterances>
+            <developerName>utterance_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Utterance 1</masterLabel>
+            <utterance>Summarize the call.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance_2</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Utterance 2</masterLabel>
+            <utterance>Give me the latest call summary.</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance_3</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Utterance 3</masterLabel>
+            <utterance>What was discussed in the last call?</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance_4</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Utterance 4</masterLabel>
+            <utterance>Summarize the most recent call transcript</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance_0_1771587890527</developerName>
+            <language>en_US</language>
+            <masterLabel>utterance_0_1771587890527</masterLabel>
+            <utterance>Yes, update</utterance>
+        </aiPluginUtterances>
+        <aiPluginUtterances>
+            <developerName>utterance_0_1771914189300</developerName>
+            <language>en_US</language>
+            <masterLabel>utterance_0_1771914189300</masterLabel>
+            <utterance>How many calls are escalated by Customer</utterance>
+        </aiPluginUtterances>
+        <canEscalate>false</canEscalate>
+        <description>This topic handles user requests to summarize the most recent call or call transcript. 
+It should be triggered when users ask for a summary of the latest or recent call without providing a specific record.</description>
+        <developerName>Summarize_Latest_Call_16jfj000001J7GX</developerName>
+        <genAiPluginInstructions>
+            <description>When this topic is triggered:
+1. Fetch the most recently updated Call Interaction record using the Apex action.
+2. Use the returned call transcript to generate a concise summary.
+3. Return the summary to the user.
+If no transcript is found, respond that no recent call transcript is available.</description>
+            <developerName>instruction_1</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>Instruction 1</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>Get_Latest_Call_Interaction_Transcript_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Summarize_Call_Transcript_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>SummarizeRecord_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Search_Latest_Call_Summary_by_Keyword_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Search_Call_Summary_By_Subject_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Generate_Post_Call_CRM_Suggestions_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>Get_Call_Sentiment_Summary_179fj000001XqDl</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>Get_Latest_Call_Interaction_Transcript_179fj000001XqDl</fullName>
+            <description>Fetches the most recently updated Call Interaction record with a transcript</description>
+            <developerName>Get_Latest_Call_Interaction_Transcript_179fj000001XqDl</developerName>
+            <invocationTarget>GetLatestCallInteractionTranscript</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Latest_Call_Interaction_Transcript</localDeveloperName>
+            <masterLabel>Get Latest Call Interaction Transcript</masterLabel>
+            <progressIndicatorMessage>Summarizing....</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>Summarize_Call_Transcript_179fj000001XqDl</fullName>
+            <description>Summarizes a call transcript provided as text into key discussion points and next actions.</description>
+            <developerName>Summarize_Call_Transcript_179fj000001XqDl</developerName>
+            <invocationTarget>Summarize_Call_Transcript</invocationTarget>
+            <invocationTargetType>generatePromptResponse</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Summarize_Call_Transcript</localDeveloperName>
+            <masterLabel>Summarize Call Transcript</masterLabel>
+            <progressIndicatorMessage>Loading.....</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>SummarizeRecord_179fj000001XqDl</fullName>
+            <description>Summarizes a single Salesforce CRM record. You must call summarizeRecord only if the user explicitly asks for a summary (e.g: &apos;Summary&apos;, &apos;Recap&apos;, &apos;Highlights&apos;). This action should be called only when there isn&apos;t a more specific summarization action.</description>
+            <developerName>SummarizeRecord_179fj000001XqDl</developerName>
+            <invocationTarget>getRecordSummarizationPrompt</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>SummarizeRecord</localDeveloperName>
+            <masterLabel>Summarize Record</masterLabel>
+            <progressIndicatorMessage>Summarizing</progressIndicatorMessage>
+            <source>EmployeeCopilot__SummarizeRecord</source>
+        </localActions>
+        <localActions>
+            <fullName>Search_Latest_Call_Summary_by_Keyword_179fj000001XqDl</fullName>
+            <description>Use this action when the user asks to search for a call summary using a keyword.
+Extract the keyword from the user’s message and pass it to the action.
+Return only the most recent call summary that matches the keyword.
+If no match is found, inform the user politely.</description>
+            <developerName>Search_Latest_Call_Summary_by_Keyword_179fj000001XqDl</developerName>
+            <invocationTarget>CallKeywordSingleSearchService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Search_Latest_Call_Summary_by_Keyword</localDeveloperName>
+            <masterLabel>Search Latest Call Summary by Keyword</masterLabel>
+            <progressIndicatorMessage>Loading...</progressIndicatorMessage>
+            <source>Search_Latest_Call_Summary_by_Keyword</source>
+        </localActions>
+        <localActions>
+            <fullName>Generate_Post_Call_CRM_Suggestions_179fj000001XqDl</fullName>
+            <description>Generates suggested CRM updates from call transcript and summary</description>
+            <developerName>Generate_Post_Call_CRM_Suggestions_179fj000001XqDl</developerName>
+            <invocationTarget>PostCallCRMSuggestionService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Generate_Post_Call_CRM_Suggestions</localDeveloperName>
+            <masterLabel>Generate Post-Call CRM Suggestions</masterLabel>
+            <progressIndicatorMessage>Loading...</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>Get_Call_Sentiment_Summary_179fj000001XqDl</fullName>
+            <description>Use this action when the user asks about call sentiment analytics, including:
+- how many calls are positive, negative, or neutral
+- summaries of call sentiment
+- subjects of positive or negative calls
+- overall call health or quality trends</description>
+            <developerName>Get_Call_Sentiment_Summary_179fj000001XqDl</developerName>
+            <invocationTarget>CallSentimentSummaryService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Get_Call_Sentiment_Summary</localDeveloperName>
+            <masterLabel>Get Call Sentiment Summary</masterLabel>
+            <progressIndicatorMessage>Analyzing call sentiment data…</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>Search_Call_Summary_By_Subject_179fj000001XqDl</fullName>
+            <description>Use this action when the user asks for a call summary by providing a call subject. 
+Extract the subject from the user’s message and pass it into the &quot;subject&quot; input parameter. 
+Return the &quot;summary&quot; output back to the user as the response.</description>
+            <developerName>Search_Call_Summary_By_Subject_179fj000001XqDl</developerName>
+            <invocationTarget>CallSubjectSearchService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>Search_Call_Summary_By_Subject</localDeveloperName>
+            <masterLabel>Search Call Summary By Subject</masterLabel>
+            <progressIndicatorMessage>Loading..</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>Summarize_Latest_Call</localDeveloperName>
+        <masterLabel>Summarize Latest Call</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is only to summarize the most recently updated call transcript.
+Do not ask the user for a record ID.
+Do not summarize anything other than the latest available call transcript.</scope>
+    </localTopics>
+    <localTopics>
+        <fullName>GeneralFAQ_16jfj000001J7GX</fullName>
+        <canEscalate>false</canEscalate>
+        <description>This topic is for helping answer customer&apos;s questions by searching through the knowledge articles and providing information from those articles. The questions can be about the company and its products, policies or business procedures</description>
+        <developerName>GeneralFAQ_16jfj000001J7GX</developerName>
+        <genAiPluginInstructions>
+            <description>If the customer&apos;s question is too vague or general, ask for more details and clarification to give a better answer.</description>
+            <developerName>requestmoredetails</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>request-more-details</masterLabel>
+            <sortOrder>0</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If you are unable to help the customer even after asking clarifying questions, ask if they want to escalate this issue to a live agent.</description>
+            <developerName>unabletohelpafterclarifying</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>unable-to-help-after-clarifying</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>If you are unable to answer customer&apos;s questions, ask if they want to escalate this issue to a live agent.</description>
+            <developerName>unabletoanswerquestions</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>unable-to-answer-questions</masterLabel>
+            <sortOrder>2</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Never provide generic information, advice or troubleshooting steps, unless retrieved from searching knowledge articles.</description>
+            <developerName>avoidgenericinformation</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>avoid-generic-information</masterLabel>
+            <sortOrder>3</sortOrder>
+        </genAiPluginInstructions>
+        <genAiPluginInstructions>
+            <description>Include sources in your response when available from the knowledge articles, otherwise proceed without them.</description>
+            <developerName>includearticlesources</developerName>
+            <language xsi:nil="true"/>
+            <masterLabel>include-article-sources</masterLabel>
+            <sortOrder>4</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>AnswerQuestionsWithKnowledge_179fj000001Xq45</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>AnswerQuestionsWithKnowledge_179fj000001Xq45</fullName>
+            <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+            <developerName>AnswerQuestionsWithKnowledge_179fj000001Xq45</developerName>
+            <invocationTarget>streamKnowledgeSearch</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+            <masterLabel>Answer Questions with Knowledge</masterLabel>
+            <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+            <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+        </localActions>
+        <localDeveloperName>GeneralFAQ</localDeveloperName>
+        <masterLabel>General FAQ</masterLabel>
+        <pluginType>Topic</pluginType>
+        <scope>Your job is solely to help with issues and answer questions about the company, its products, procedures, or policies by searching knowledge articles.</scope>
+        <source>SvcCopilotTmpl__GeneralFAQ</source>
+    </localTopics>
+    <masterLabel>Call Summary Agent New</masterLabel>
+    <plannerActions>
+        <fullName>AnswerQuestionsWithKnowledge_16jfj000001J7GX</fullName>
+        <description>Answers questions about company policies and procedures, troubleshooting steps, or product information. For example: “What is your return policy?” “How do I fix an issue?” or “What features does a product have?”</description>
+        <developerName>AnswerQuestionsWithKnowledge_16jfj000001J7GX</developerName>
+        <invocationTarget>streamKnowledgeSearch</invocationTarget>
+        <invocationTargetType>standardInvocableAction</invocationTargetType>
+        <isConfirmationRequired>false</isConfirmationRequired>
+        <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+        <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+        <masterLabel>Answer Questions with Knowledge</masterLabel>
+        <progressIndicatorMessage>Getting answers</progressIndicatorMessage>
+        <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+    </plannerActions>
+    <plannerSurfaces>
+        <adaptiveResponseAllowed>true</adaptiveResponseAllowed>
+        <callRecordingAllowed>false</callRecordingAllowed>
+        <surface>SurfaceAction__Messaging</surface>
+        <surfaceType>Messaging</surfaceType>
+    </plannerSurfaces>
+    <plannerType>AiCopilot__ReAct</plannerType>
+</GenAiPlannerBundle>

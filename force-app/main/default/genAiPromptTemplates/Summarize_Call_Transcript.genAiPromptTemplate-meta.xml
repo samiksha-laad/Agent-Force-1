@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_1</activeVersionIdentifier>
+    <description>Summarizes a call transcript provided as text into key discussion points and next actions.</description>
+    <developerName>Summarize_Call_Transcript</developerName>
+    <masterLabel>Summarize Call Transcript</masterLabel>
+    <templateVersions>
+        <content>{!$Input:transcript}
+</content>
+        <inputs>
+            <apiName>transcript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>transcript</masterLabel>
+            <referenceName>Input:transcript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__global</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

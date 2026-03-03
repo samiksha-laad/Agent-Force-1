@@ -1,0 +1,14 @@
+{
+  "required" : [ "callRecordId" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "callRecordId" : {
+      "title" : "callRecordId",
+      "description" : "This is the Call Interaction record that was identified earlier in the conversation.\nUse this record to analyze the call transcript and summary.\nDo not ask the user to provide this value manually.\n",
+      "lightning:type" : "lightning__recordIdType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Use this action when the user asks any question about past calls, call history, discussions, outcomes, decisions, or conclusions across call interactions.
+
+This action should search across all Call Interaction records and answer using call transcripts, summaries, and subjects only.
+
+Do not invent answers. If no relevant call information is found, clearly say so.</description>
+    <developerName>Call_Intelligence_Global_Q_A</developerName>
+    <invocationTarget>Call_Intelligence_Global_Q_A</invocationTarget>
+    <invocationTargetType>generatePromptResponse</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <localDeveloperName>Call_Intelligence_Global_Q_A</localDeveloperName>
+    <masterLabel>Call Intelligence – Global Q&amp;A</masterLabel>
+    <progressIndicatorMessage>Analyzing call interactions...</progressIndicatorMessage>
+</GenAiFunction>

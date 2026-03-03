@@ -1,0 +1,59 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "negativeCount" : {
+      "title" : "negativeCount",
+      "description" : "List of subjects for calls that have Negative sentiment.",
+      "lightning:type" : "lightning__integerType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "negativeSubjects" : {
+      "title" : "negativeSubjects",
+      "description" : "List of subjects for calls that have Negative sentiment.",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__textType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "neutralCount" : {
+      "title" : "neutralCount",
+      "description" : "Total number of calls with Positive sentiment in the selected date range.",
+      "lightning:type" : "lightning__integerType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "positiveCount" : {
+      "title" : "positiveCount",
+      "description" : "Total number of calls with Positive sentiment in the selected date range.",
+      "lightning:type" : "lightning__integerType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "positiveSubjects" : {
+      "title" : "positiveSubjects",
+      "description" : "List of subjects for calls that have Positive sentiment.",
+      "maxItems" : 2000,
+      "items" : {
+        "lightning:type" : "lightning__textType"
+      },
+      "lightning:type" : "lightning__listType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

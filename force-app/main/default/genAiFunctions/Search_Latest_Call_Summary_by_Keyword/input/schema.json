@@ -1,0 +1,14 @@
+{
+  "required" : [ "keyword" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "keyword" : {
+      "title" : "keyword",
+      "description" : "The keyword provided by the user to search within call summaries.\nExtract a single meaningful keyword from the user’s request.\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

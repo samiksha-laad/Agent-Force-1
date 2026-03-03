@@ -1,0 +1,14 @@
+{
+  "required" : [ "subject" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "subject" : {
+      "title" : "subject",
+      "description" : "The subject of the call provided by the user. \nExtract only the subject text from the user’s request without additional words.\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

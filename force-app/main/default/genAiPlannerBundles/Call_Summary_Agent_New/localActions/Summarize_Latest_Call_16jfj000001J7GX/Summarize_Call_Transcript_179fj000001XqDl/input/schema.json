@@ -1,0 +1,14 @@
+{
+  "required" : [ "Input:transcript" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Input:transcript" : {
+      "title" : "transcript",
+      "description" : "Summarize the call......",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

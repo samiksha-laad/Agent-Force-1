@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Use this action when the user asks to search for a call summary using a keyword.
+Extract the keyword from the user’s message and pass it to the action.
+Return only the most recent call summary that matches the keyword.
+If no match is found, inform the user politely.</description>
+    <developerName>Search_Latest_Call_Summary_by_Keyword</developerName>
+    <invocationTarget>CallKeywordSingleSearchService</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+    <localDeveloperName>Search_Latest_Call_Summary_by_Keyword</localDeveloperName>
+    <masterLabel>Search Latest Call Summary by Keyword</masterLabel>
+    <progressIndicatorMessage>Loading...</progressIndicatorMessage>
+</GenAiFunction>

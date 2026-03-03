@@ -1,0 +1,14 @@
+{
+  "required" : [ "Input:question" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "Input:question" : {
+      "title" : "question",
+      "description" : "The user’s question about call history, discussions, or outcomes.\n",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

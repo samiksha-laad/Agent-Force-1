@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_3</activeVersionIdentifier>
+    <developerName>Analyze_Escalated_Calls_Service_Improvement</developerName>
+    <masterLabel>Analyze Escalated Calls – Service Improvement</masterLabel>
+    <templateVersions>
+        <content>You are an AI assistant acting as a customer service quality analyst.
+
+You are given escalated customer call transcripts below.
+
+Escalated Calls:
+{!$Input:escalatedCalls}
+
+Your task:
+1. Analyze the escalated calls
+2. Identify the main reasons customers escalated
+3. Determine where customer service needs improvement
+
+Guidelines:
+- Use ONLY the provided call transcripts
+- Identify repeated themes such as:
+ - EMI or pricing confusion
+ - Delays or follow-ups
+ - Poor communication
+ - Product knowledge gaps
+ - Process or policy issues
+- Do NOT invent information
+
+Respond in clear bullet points:
+- Improvement Area
+- Explanation
+</content>
+        <inputs>
+            <apiName>escalatedCalls</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>escalatedCalls</masterLabel>
+            <referenceName>Input:escalatedCalls</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_1</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI analyzing a customer service call transcript.
+
+Transcript:
+{!$Input:escalatedCalls} 
+Task:
+Determine whether this call should be considered ESCALATED.
+
+Escalated means:
+- Customer is unhappy, frustrated, or dissatisfied
+- Customer asks to speak to manager
+- Customer threatens to complain, cancel, or escalate
+- Agent fails to resolve the issue
+
+Respond with ONLY ONE word:
+
+YES or NO
+</content>
+        <inputs>
+            <apiName>escalatedCalls</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>escalatedCalls</masterLabel>
+            <referenceName>Input:escalatedCalls</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_2</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI analyzing a customer service call transcript.
+
+Transcript:
+{!$Input:escalatedCalls}
+Task:
+Determine whether this call should be considered ESCALATED.
+
+Escalated means:
+- Customer is unhappy, frustrated, or dissatisfied
+- Customer asks to speak to manager
+- Customer threatens to complain, cancel, or escalate
+- Agent fails to resolve the issue
+
+Respond with ONLY ONE word:
+
+YES or NO
+</content>
+        <inputs>
+            <apiName>escalatedCalls</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>escalatedCalls</masterLabel>
+            <referenceName>Input:escalatedCalls</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_3</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__global</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>

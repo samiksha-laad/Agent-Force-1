@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>Call_Intelligence_Global_Q_A</members>
+		<members>Search_Latest_Call_Summary_by_Keyword</members>
+		<name>GenAiFunction</name>
+	</types>
+	<types>
+		<members>Agentforce_Employee_Agent</members>
+		<members>Agentforce_Service_Agent</members>
+		<members>Call_Summary_Agent_New</members>
+		<members>Call_Transcript_Summarization_Copilot</members>
+		<name>GenAiPlannerBundle</name>
+	</types>
+	<version>66.0</version>
+</Package>
