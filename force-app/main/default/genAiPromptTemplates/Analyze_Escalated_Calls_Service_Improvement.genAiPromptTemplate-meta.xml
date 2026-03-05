@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
-    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_3</activeVersionIdentifier>
+    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_5</activeVersionIdentifier>
     <developerName>Analyze_Escalated_Calls_Service_Improvement</developerName>
     <masterLabel>Analyze Escalated Calls – Service Improvement</masterLabel>
     <templateVersions>
@@ -98,6 +98,110 @@ YES or NO
         <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
         <status>Published</status>
         <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_3</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI analyzing a customer service call transcript.
+
+Your task is to determine whether the call should be considered ESCALATED.
+
+Definition of Escalated:
+A call is considered escalated if any of the following occur:
+- The customer is clearly unhappy, frustrated, or dissatisfied.
+- The customer asks to speak with a supervisor or manager.
+- The customer threatens to complain, cancel service, or escalate the issue.
+- The agent fails to resolve the customer&apos;s issue.
+
+Instructions:
+1. Carefully read the transcript.
+2. Determine if the situation qualifies as escalated.
+3. Respond with ONLY ONE WORD from the following options:
+
+YES
+NO
+
+Do not provide any explanation.
+Do not return any additional text.
+
+Transcript:
+{!$Input:escalatedCalls}
+</content>
+        <inputs>
+            <apiName>escalatedCalls</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>escalatedCalls</masterLabel>
+            <referenceName>Input:escalatedCalls</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_4</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are an AI analyzing a customer service call transcript.
+
+Your task is to determine whether the call should be considered ESCALATED.
+
+---------------------------------------
+DEFINITION OF ESCALATED CALL
+---------------------------------------
+
+A call should be classified as ESCALATED only if the customer clearly indicates dissatisfaction or requests higher-level intervention.
+
+Examples of escalation situations:
+- The customer explicitly asks to speak with a supervisor or manager.
+- The customer demands escalation of the issue.
+- The customer expresses strong frustration, anger, or dissatisfaction.
+- The customer states that the issue has not been resolved after multiple attempts.
+- The customer threatens to cancel service or file a complaint.
+
+---------------------------------------
+DO NOT MARK AS ESCALATED IF
+---------------------------------------
+
+Return NO if the customer is simply:
+- Asking for a status update
+- Requesting information
+- Calmly discussing an issue
+- Following up on a previous request
+- Mentioning an escalation that is already in process without demanding escalation
+
+---------------------------------------
+INSTRUCTIONS
+---------------------------------------
+
+1. Carefully read the transcript.
+2. Determine if the call qualifies as escalated.
+3. Respond with ONLY ONE WORD from the options below.
+
+---------------------------------------
+OUTPUT FORMAT (MANDATORY)
+---------------------------------------
+
+YES
+NO
+
+Rules:
+- Return exactly one word.
+- Do not provide explanations.
+- Do not add punctuation.
+- Do not add extra text.
+
+---------------------------------------
+TRANSCRIPT
+---------------------------------------
+
+{!$Input:escalatedCalls}
+</content>
+        <inputs>
+            <apiName>escalatedCalls</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>escalatedCalls</masterLabel>
+            <referenceName>Input:escalatedCalls</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_5</versionIdentifier>
     </templateVersions>
     <type>einstein_gpt__global</type>
     <visibility>Global</visibility>

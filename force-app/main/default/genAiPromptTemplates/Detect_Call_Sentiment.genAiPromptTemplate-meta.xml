@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
-    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_15</activeVersionIdentifier>
+    <activeVersionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_20</activeVersionIdentifier>
     <developerName>Detect_Call_Sentiment</developerName>
     <masterLabel>Detect_Call_Sentiment</masterLabel>
     <templateVersions>
@@ -637,8 +637,291 @@ OUTPUT RULES (MANDATORY):
             <required>true</required>
         </inputs>
         <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
-        <status>Draft</status>
+        <status>Published</status>
         <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_16</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- dissatisfaction
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultVertexAIGeminiPro25</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_17</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+-Satisfied
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+
+Transcript:
+{{callTranscript}}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultVertexAIGeminiPro25</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_18</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME.
+
+This is NOT emotional sentiment.
+
+Follow this DECISION LOGIC EXACTLY:
+
+STEP 1 (NEGATIVE CHECK):
+If the transcript contains ANY of the following:
+- problem
+- issue
+- delay
+- risk
+- complaint
+- escalation
+- unresolved concern
+
+Then return:
+Negative
+
+STEP 2 (POSITIVE CHECK):
+If STEP 1 did NOT apply and the transcript contains ANY of the following:
+- completion
+- success
+- confirmation
+- agreement
+- appreciation
+- approval
+- progress
+- things are working
+-Satisfied
+- resolved
+- next steps agreed
+
+Then return:
+Positive
+
+STEP 3 (NEUTRAL):
+Return Neutral ONLY if:
+- no problems
+- no success
+- no confirmation
+- purely informational discussion
+- no resolved
+
+Transcript:
+{!$Input:callTranscript}
+
+OUTPUT RULES (MANDATORY):
+- Output EXACTLY one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_19</versionIdentifier>
+    </templateVersions>
+    <templateVersions>
+        <content>You are a system that classifies BUSINESS CALL OUTCOME based on a call transcript.
+
+Your task is to determine the Sentiment of the call.
+
+Follow the rules exactly.
+
+---------------------------------------
+SENTIMENT CLASSIFICATION RULES
+---------------------------------------
+
+Positive:
+Return Positive if the transcript clearly indicates satisfaction, appreciation, successful resolution, confirmation, agreement, or progress.
+
+Examples of Positive signals:
+- issue resolved
+- thank you
+- satisfied
+- everything is working
+- confirmation received
+- successful completion
+- appreciation for support
+- agreement on next steps
+- progress has been made
+
+Negative:
+Return Negative if the transcript clearly expresses dissatisfaction, frustration, complaints, anger, repeated unresolved issues, or strong urgency.
+
+Examples of Negative signals:
+- very frustrated
+- this problem is still not fixed
+- I have called multiple times
+- this is unacceptable
+- complaint about service
+- demanding immediate resolution
+- delay causing problems
+- unresolved concern
+
+Neutral:
+Return Neutral if the transcript is informational, such as:
+- checking status
+- asking for updates
+- requesting clarification
+- discussing an issue calmly
+- confirming whether a request is being processed
+- informational discussion without satisfaction or complaint
+
+IMPORTANT RULE:
+The presence of words like &quot;issue&quot;, &quot;problem&quot;, or &quot;delay&quot; alone does NOT make the sentiment Negative.
+If the tone is calm and informational, classify it as Neutral.
+
+---------------------------------------
+INPUT TRANSCRIPT
+---------------------------------------
+
+{!$Input:callTranscript}
+
+---------------------------------------
+OUTPUT FORMAT (MANDATORY)
+---------------------------------------
+
+Return the output EXACTLY as one word:
+
+Positive
+Neutral
+Negative
+
+Rules:
+- Output exactly one word
+- Allowed values: Positive, Neutral, Negative
+- Case-sensitive
+- No punctuation
+- No explanation
+- No extra spaces
+</content>
+        <inputs>
+            <apiName>callTranscript</apiName>
+            <definition>primitive://String</definition>
+            <masterLabel>callTranscript</masterLabel>
+            <referenceName>Input:callTranscript</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultOpenAIGPT4OmniMini</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>cw+fY3Vx44lJzXOajaWRnJiAXTdlFEjsYVS7I4II/KI=_20</versionIdentifier>
     </templateVersions>
     <type>einstein_gpt__global</type>
     <visibility>Global</visibility>
