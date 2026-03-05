@@ -14,7 +14,7 @@
         <inputParameters>
             <name>Input:escalatedCalls</name>
             <value>
-                <stringValue>escalatedCalls</stringValue>
+                <elementReference>$Record.Call_Transcript__c</elementReference>
             </value>
         </inputParameters>
         <nameSegment>Analyze_Escalated_Calls_Service_Improvement</nameSegment>
@@ -35,7 +35,7 @@
         <inputParameters>
             <name>Input:callTranscript</name>
             <value>
-                <stringValue>callTranscript</stringValue>
+                <elementReference>$Record.Call_Transcript__c</elementReference>
             </value>
         </inputParameters>
         <nameSegment>Detect_Call_Sentiment</nameSegment>
@@ -75,7 +75,7 @@
         <locationY>0</locationY>
         <assignmentItems>
             <assignToReference>esclatedcall</assignToReference>
-            <operator>Add</operator>
+            <operator>Assign</operator>
             <value>
                 <elementReference>Analyze_Escalated_Calls_Service_Improvement.promptResponse</elementReference>
             </value>
@@ -110,10 +110,10 @@
             <name>yes</name>
             <conditionLogic>and</conditionLogic>
             <conditions>
-                <leftValueReference>assign_esclated_calls</leftValueReference>
-                <operator>WasVisited</operator>
+                <leftValueReference>esclatedcall</leftValueReference>
+                <operator>EqualTo</operator>
                 <rightValue>
-                    <booleanValue>true</booleanValue>
+                    <stringValue>yes</stringValue>
                 </rightValue>
             </conditions>
             <connector>
@@ -131,9 +131,6 @@
                     <booleanValue>false</booleanValue>
                 </rightValue>
             </conditions>
-            <connector>
-                <targetReference>Copy_1_of_Update_Records_2</targetReference>
-            </connector>
             <label>No</label>
         </rules>
     </decisions>
@@ -159,19 +156,6 @@
         </value>
     </processMetadataValues>
     <processType>AutoLaunchedFlow</processType>
-    <recordUpdates>
-        <name>Copy_1_of_Update_Records_2</name>
-        <label>Copy 1 of Update Records 2</label>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
-        <inputAssignments>
-            <field>Customer_Esclation__c</field>
-            <value>
-                <booleanValue>false</booleanValue>
-            </value>
-        </inputAssignments>
-        <inputReference>$Record</inputReference>
-    </recordUpdates>
     <recordUpdates>
         <name>update</name>
         <label>update</label>
@@ -232,7 +216,7 @@
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>Obsolete</status>
+    <status>Active</status>
     <variables>
         <name>esclatedcall</name>
         <dataType>String</dataType>
